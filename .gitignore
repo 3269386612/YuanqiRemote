@@ -1,0 +1,19 @@
+# 构建产物与本地临时文件
+/*/build/
+/dist/
+/debug.keystore
+*.idsig
+*.apk
+
+# 开发过程截图 / 录屏 / UI dump
+/*.png
+/*.mp4
+/ui_*.xml
+
+# IDE / 系统
+.gradle/
+.idea/
+*.iml
+local.properties
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">元气遥控 · 平板端</string>
+    <string name="access_label">元气遥控 手势执行服务</string>
+    <string name="access_desc">接收手机端遥控指令，在平板上模拟滑动、点击和进度条拖动手势。仅用于本机持有者在局域网内控制自己的设备。</string>
+</resources>
